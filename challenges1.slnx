@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/challenges/">
+    <Project Path="challenges1-2/challenges1-2.csproj" />
+    <Project Path="challenges1-3/challenges1-3.csproj" />
+    <Project Path="challenges1-4/challenges1-4.csproj" />
+    <Project Path="challenges1-5/challenges1-5.csproj" />
+    <Project Path="challenges1-6/challenges1-6.csproj" />
+    <Project Path="challenges1/challenges1-1.csproj" />
+  </Folder>
+</Solution>
